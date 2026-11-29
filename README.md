@@ -25,7 +25,7 @@ This repository is the home of the Kosken community. The conversation is in [Dis
 
 1. Search the discussions. Maybe somebody asked the same question.
 2. Give the versions: the tool (`mytuner -version`, `pgtuner -version`), the database server and the operating system.
-3. Remove passwords, host names and other private data from logs and reports.
+3. Delete passwords, host names and other private data from logs and reports.
 4. Mark the answer that solved your question. Then the next person finds it.
 
 ## Projects
