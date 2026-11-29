@@ -30,7 +30,7 @@ Questions and ideas go in [Discussions](https://github.com/orgs/koskenai/discuss
 ## Before you post
 
 1. Search the discussions and the [Kosken docs](https://kosken.ai/docs/). Maybe somebody asked the same question.
-2. Give the versions: the agent (`kosken-agent version`) or the panel version in the page footer, the operating system, and for the tools `mytuner -version` or `pgtuner -version` and the database server.
+2. Give the versions. For Kosken, give the agent version (`kosken-agent version`) or the panel version in the page footer, and the operating system. For a tool, give `mytuner -version` or `pgtuner -version` and the database server.
 3. Delete passwords, keys, tokens, host names and other private data from logs, screenshots and reports.
 4. Mark the answer that solved your question. Then the next person finds it.
 
