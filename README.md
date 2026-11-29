@@ -5,7 +5,7 @@
   </picture></a>
 </p>
 
-This repository is the home of the Kosken community. The conversation is in [Discussions](https://github.com/koskenai/community/discussions). The repository holds no code.
+This repository is the home of the Kosken community. Questions and ideas go in [Discussions](https://github.com/orgs/koskenai/discussions). Bugs in Kosken go in the [issues](https://github.com/koskenai/community/issues). The repository holds no code.
 
 ## Where to post
 
@@ -16,6 +16,8 @@ This repository is the home of the Kosken community. The conversation is in [Dis
 | Something that you built or a result that you want to share | [Show and tell](https://github.com/koskenai/community/discussions/categories/show-and-tell) |
 | News and releases from the Kosken team | [Announcements](https://github.com/koskenai/community/discussions/categories/announcements) |
 | All other topics | [General](https://github.com/koskenai/community/discussions/categories/general) |
+| Chat with the team and other users | [Discord](https://discord.gg/ndJYND2fY) |
+| A bug in Kosken: the website, the panel, the agent or a recipe | [Report a bug](https://github.com/koskenai/community/issues/new/choose) |
 | A bug in mytuner | [mytuner issues](https://github.com/koskenai/mytuner/issues) |
 | A bug in pgtuner | [pgtuner issues](https://github.com/koskenai/pgtuner/issues) |
 | A security problem | [Security policy](https://github.com/koskenai/.github/blob/main/SECURITY.md). Do not post it in public. |

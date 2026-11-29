@@ -1,0 +1,56 @@
+name: Kosken bug report
+description: Kosken (the website, the panel, the agent or a recipe) gives a wrong result or an error.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not write passwords, keys, tokens or private host names here. For a security problem, read the security policy and do not open an issue.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Website (kosken.ai)
+        - Panel (app.kosken.ai or a workspace)
+        - Agent or executor on a server
+        - Recipe or incident
+        - Alerts and channels
+        - Billing
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The agent version (`kosken-agent -version`) or the panel version in the page footer, if you know it.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: The steps that show the problem.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Result
+      description: What happened. Add a screenshot or the error text. Add the incident number or the request ID from the page footer if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What you expected to happen.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system of the server
+      description: For an agent problem, the distribution and version, for example Ubuntu 24.04 or Debian 12.

@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/orgs/koskenai/discussions
+    about: Ask in Kosken Community Discussions.
+  - name: Bug in mytuner
+    url: https://github.com/koskenai/mytuner/issues/new/choose
+    about: Report it in the mytuner repository.
+  - name: Bug in pgtuner
+    url: https://github.com/koskenai/pgtuner/issues/new/choose
+    about: Report it in the pgtuner repository.
+  - name: Security problem
+    url: https://github.com/koskenai/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Read the security policy.
