@@ -23,7 +23,7 @@ body:
     id: version
     attributes:
       label: Version
-      description: The agent version (`kosken-agent -version`) or the panel version in the page footer, if you know it.
+      description: The agent version (`kosken-agent version`) or the panel version in the page footer, if you know it.
   - type: textarea
     id: steps
     attributes:
@@ -39,7 +39,7 @@ body:
     id: actual
     attributes:
       label: Result
-      description: What happened. Add a screenshot or the error text. Add the incident number or the request ID from the page footer if there is one.
+      description: What happened. Add a screenshot or the error text. Add the incident number, or the request ID from the page footer, if there is one.
     validations:
       required: true
   - type: textarea
